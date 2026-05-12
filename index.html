@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Modern Signup Form</title>
+
+		<link rel="stylesheet" href="style.css" />
+	</head>
+
+	<body>
+		<div class="background-glow glow1"></div>
+		<div class="background-glow glow2"></div>
+
+		<!-- SIGNUP FORM -->
+
+		<div class="container" id="signupContainer">
+			<h1 class="title">Create Account</h1>
+
+			<p class="subtitle">
+				Fill all details to complete your signup
+			</p>
+
+			<form id="signupForm">
+				<div class="form-grid">
+					<div class="input-box">
+						<label>First Name</label>
+
+						<input
+							type="text"
+							id="firstName"
+							placeholder="John"
+						/>
+
+						<small class="error-text"></small>
+					</div>
+
+					<div class="input-box">
+						<label>Last Name</label>
+
+						<input
+							type="text"
+							id="lastName"
+							placeholder="Doe"
+						/>
+
+						<small class="error-text"></small>
+					</div>
+
+					<div class="input-box">
+						<label>Phone Number</label>
+
+						<input
+							type="text"
+							id="phone"
+							placeholder="03**********"
+						/>
+
+						<small class="error-text"></small>
+					</div>
+
+					<div class="input-box">
+						<label>Age</label>
+
+						<input
+							type="text"
+							id="age"
+							placeholder="18+"
+						/>
+
+						<small class="error-text"></small>
+					</div>
+
+					<div class="input-box">
+						<label>Nationality</label>
+
+						<input
+							type="text"
+							id="nationality"
+							placeholder="Pakistani"
+						/>
+
+						<small class="error-text"></small>
+					</div>
+
+					<div class="input-box">
+						<label>Gender</label>
+
+						<select id="gender">
+							<option value="">Select Gender</option>
+
+							<option value="Male">Male</option>
+
+							<option value="Female">Female</option>
+						</select>
+
+						<small class="error-text"></small>
+					</div>
+
+					<div class="input-box">
+						<label>Email</label>
+
+						<input
+							type="text"
+							id="email"
+							placeholder="example@gmail.com"
+						/>
+
+						<small class="error-text"></small>
+					</div>
+
+					<div class="input-box">
+						<label>Password</label>
+
+						<input
+							type="password"
+							id="password"
+							placeholder="******"
+						/>
+
+						<small class="error-text"></small>
+					</div>
+
+					<div class="input-box address-box">
+						<label>Address</label>
+
+						<textarea
+							id="address"
+							placeholder="Enter your address..."
+						></textarea>
+
+						<small class="error-text"></small>
+					</div>
+				</div>
+
+				<button class="btn" type="submit">
+					Create Account
+				</button>
+			</form>
+		</div>
+
+		<!-- DASHBOARD -->
+
+		<div class="dashboard hidden" id="dashboard">
+			<h1>Welcome To Dashboard 🎉</h1>
+
+			<p>Your signup completed successfully</p>
+		</div>
+
+		<script src="script.js"></script>
+	</body>
+</html>
